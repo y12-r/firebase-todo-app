@@ -1,10 +1,8 @@
 import './style.css';
-// Import the functions you need from the SDKs you need
 import { initializeApp } from 'firebase/app';
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+import { signInWithEmailAndPassword } from 'firebase/auth';
+import { getAuth } from 'firebase/auth';
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: 'AIzaSyCxdjL5M6SAzVN8trwOGHgAt8i4Wi1XFiU',
   authDomain: 'fir-todo-app-49a4a.firebaseapp.com',
@@ -14,5 +12,22 @@ const firebaseConfig = {
   appId: '1:61736092361:web:f7555ed1635fc121a6c318',
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const form = document.querySelector('#sign-in-form');
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  const email = document.querySelector('#email').value;
+  const password = document.querySelector('#password').value;
+
+  signInWithEmailAndPassword(auth, email, password)
+    .then(() => {
+      console.log('サインインしました');
+      window.location.assign('todo.html');
+    })
+    .catch((error) => {
+      console.log('エラーが発生しました', error.code);
+    });
+});
