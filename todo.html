@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>firebase-todo-app</title>
+    <script type="module" crossorigin src="/firebase-todo-app/assets/todo-CPtbc9CB.js"></script>
+    <link rel="modulepreload" crossorigin href="/firebase-todo-app/assets/firebase-B3l0IsLZ.js">
+    <link rel="stylesheet" crossorigin href="/firebase-todo-app/assets/firebase-2eSuo_ri.css">
+  </head>
+  <body>
+    <main class="todo-container">
+      <header class="todo-header">
+        <p id="user-email"></p>
+        <button id="sign-out">サインアウト</button>
+      </header>
+
+      <section class="todo-card">
+        <form id="todo-form" class="todo-form">
+          <input type="text" id="todo-input" />
+          <button type="submit">追加</button>
+        </form>
+
+        <nav class="filter-buttons">
+          <button id="filter-all">全て</button>
+          <button id="filter-incomplete">未完了</button>
+          <button id="filter-completed">完了</button>
+        </nav>
+
+        <ul id="todo-list"></ul>
+      </section>
+    </main>
+
+  </body>
+</html>

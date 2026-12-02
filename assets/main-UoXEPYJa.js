@@ -1,0 +1,1 @@
+import{f as e,t}from"./firebase-B3l0IsLZ.js";document.querySelector(`#sign-in-form`).addEventListener(`submit`,n=>{n.preventDefault();let r=document.querySelector(`#email`).value,i=document.querySelector(`#password`).value;e(t,r,i).then(()=>{console.log(`サインインしました`),window.location.assign(`todo.html`)}).catch(e=>{console.log(`エラーが発生しました`,e.code)})});
