@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODOアプリ</title>
+  </head>
+  <body>
+    <p id="user-email"></p>
+    <button id="sign-out">サインアウト</button>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" />
+      <button type="submit">追加</button>
+    </form>
+
+    <div>
+      <button id="filter-all">全て</button>
+      <button id="filter-incomplete">未完了</button>
+      <button id="filter-completed">完了</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+
+    <script type="module" src="/src/todo.js"></script>
+  </body>
+</html>
