@@ -3,24 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TODOアプリ</title>
+    <title>firebase-todo-app</title>
   </head>
   <body>
-    <p id="user-email"></p>
-    <button id="sign-out">サインアウト</button>
+    <main class="todo-container">
+      <header class="todo-header">
+        <p id="user-email"></p>
+        <button id="sign-out">サインアウト</button>
+      </header>
 
-    <form id="todo-form">
-      <input type="text" id="todo-input" />
-      <button type="submit">追加</button>
-    </form>
+      <section class="todo-card">
+        <form id="todo-form" class="todo-form">
+          <input type="text" id="todo-input" />
+          <button type="submit">追加</button>
+        </form>
 
-    <div>
-      <button id="filter-all">全て</button>
-      <button id="filter-incomplete">未完了</button>
-      <button id="filter-completed">完了</button>
-    </div>
+        <nav class="filter-buttons">
+          <button id="filter-all">全て</button>
+          <button id="filter-incomplete">未完了</button>
+          <button id="filter-completed">完了</button>
+        </nav>
 
-    <ul id="todo-list"></ul>
+        <ul id="todo-list"></ul>
+      </section>
+    </main>
 
     <script type="module" src="/src/todo.js"></script>
   </body>

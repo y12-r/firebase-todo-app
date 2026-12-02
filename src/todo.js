@@ -58,7 +58,7 @@ function displayTodos(itemsQuerySnapshot, user) {
     });
 
     const deleteButton = document.createElement('button');
-    deleteButton.textContent = '削除';
+    deleteButton.textContent = '×';
 
     li.appendChild(deleteButton);
 
